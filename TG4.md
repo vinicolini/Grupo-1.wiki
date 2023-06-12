@@ -1,6 +1,14 @@
-![image](https://user-images.githubusercontent.com/111457079/236931124-a657662a-9879-4d96-9c63-ce233542b02c.png)
+[Blank diagram (4).pdf](https://github.com/vinicolini/Grupo-1/files/11728532/Blank.diagram.4.pdf)
 
-  Como padrões dos modelos de interação utilizamos:
-* Coesão Alta - simplificamos o projeto para ficar de mais fácil entendimento.
-* Criador – Nossa classe controladora Pesquisa, criou uma outra classe Pesquisa que criou a classe Grupo.
-* Controlador – Usamos como controlador a classe Pesquisa, que serve como intermediador para a criação dos processos.
+Controlador- A classe Controlador Pesquisa desempenha um papel fundamental na facilitação da execução das tarefas, sendo uma entidade artificialmente criada para receber e processar as mensagens de operações do sistema. Além disso, a aplicação deste padrão também amplia as possibilidades de reutilização.
+
+
+Coesão alta-
+buscamos estabelecer responsabilidades claras para todas as classes, de modo a simplificar a compreensão do projeto como um todo e promover um baixo acoplamento.
+
+
+Criador – 
+A classe Controladora Pesquisa gerou a classe Pesquisa, que por sua vez criou a classe Grupo. A adoção desse padrão visa preservar um baixo acoplamento entre as classes, ao mesmo tempo em que promove alta coesão.
+
+Baixo acoplamento- 
+Adotamos o baixo acoplamento como estratégia para minimizar as alterações necessárias em caso de modificações em classes específicas. Além disso, visamos facilitar a compreensão do projeto e aumentar seu potencial de reutilização, promovendo a independência das classes dentro desse contexto.

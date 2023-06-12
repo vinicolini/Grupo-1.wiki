@@ -1,4 +1,6 @@
-[Blank diagram (4).pdf](https://github.com/vinicolini/Grupo-1/files/11728532/Blank.diagram.4.pdf)
+
+![image](https://github.com/vinicolini/Grupo-1/assets/111457079/6c8c98a4-5bc3-4fc2-bb66-2e6c455a653b)
+
 
 Controlador- A classe Controlador Pesquisa desempenha um papel fundamental na facilitação da execução das tarefas, sendo uma entidade artificialmente criada para receber e processar as mensagens de operações do sistema. Além disso, a aplicação deste padrão também amplia as possibilidades de reutilização.
 
